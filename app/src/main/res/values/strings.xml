@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">OneApp: iMusic</string>
+    <string name="brand_parent">ONEAPP</string>
+    <string name="brand_product">iMusic</string>
+    <string name="tagline">Play • Discover • Enjoy</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_explore">Studio</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_search">Search music</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Cycle repeat mode</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share song or app</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_queue">Playback queue</string>
+    <string name="cd_devices">Audio output device</string>
+    <string name="cd_sleep_timer">Sleep timer</string>
+    <string name="cd_album_art">Album artwork</string>
+    <string name="cd_collapse">Collapse player</string>
+    <string name="cd_close_player">Close mini player</string>
+
+    <!-- Playback service notification -->
+    <string name="notification_channel_name">Music Playback</string>
+    <string name="notification_channel_desc">Controls for OneApp: iMusic audio playback</string>
+
+    <!-- Permissions -->
+    <string name="permission_audio_title">Access Your Music</string>
+    <string name="permission_audio_body">OneApp: iMusic scans audio files on your device so you can play songs, albums, and playlists with real-time 2D, 3D, 4D, and 8D spatial audio.</string>
+    <string name="permission_allow">Allow Access</string>
+    <string name="permission_import_files">Import Audio Files</string>
+    <string name="share_app_text">Experience music in real-time 2D, 3D, 4D &amp; 8D binaural spatial audio with OneApp: iMusic!</string>
+</resources>

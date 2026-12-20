@@ -1,0 +1,6 @@
+{
+  "name": "OneApp: iMusic",
+  "description": "Premium Android music player with real-time 2D, 3D, 4D, and 8D binaural spatial audio, equalizer, playlists, and local library management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
